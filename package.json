@@ -1,1 +1,37 @@
-{"author":"Dylan Yancey (YanceySheets)","bin":{"verified-human-review-mcp":"./stdio.mjs"},"description":"MCP tools to buy a named human's review/attestation (Dylan Yancey, USA). $15/$25/$45 prepaid via PayPal; no auto-charge.","engines":{"node":">=18"},"files":["stdio.mjs","mcp-worker.js","README.md","LICENSE","agent-card.json","server.json"],"keywords":["mcp","model-context-protocol","human-in-the-loop","attestation","verification","agent-commerce"],"license":"MIT","main":"./stdio.mjs","mcpName":"io.github.dylansyancey77-cmd/verified-human-review","name":"verified-human-review-mcp","type":"module","version":"0.1.0"}
+{
+  "author": "Dylan Yancey (YanceySheets)",
+  "bin": {
+    "verified-human-review-mcp": "./stdio.mjs"
+  },
+  "description": "MCP tools to buy a named human's review/attestation (Dylan Yancey, USA). $15/$25/$45 prepaid via PayPal; no auto-charge.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "stdio.mjs",
+    "mcp-worker.js",
+    "README.md",
+    "LICENSE",
+    "agent-card.json",
+    "server.json"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "human-in-the-loop",
+    "attestation",
+    "verification",
+    "agent-commerce"
+  ],
+  "license": "MIT",
+  "main": "./stdio.mjs",
+  "mcpName": "io.github.dylansyancey77-cmd/verified-human-review",
+  "name": "verified-human-review-mcp",
+  "type": "module",
+  "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dylansyancey77-cmd/verified-human-review-mcp.git"
+  },
+  "homepage": "https://github.com/dylansyancey77-cmd/verified-human-review-mcp"
+}

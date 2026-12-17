@@ -1,1 +1,120 @@
-{"capabilities":{"pushNotifications":false,"streaming":false},"defaultInputModes":["text/plain","application/json"],"defaultOutputModes":["text/plain","application/json"],"description":"A real named human (Dylan Yancey, West Monroe, Louisiana, USA) reviews, verifies, or attests things an AI agent cannot: plausibility/taste review, real-world fact check, approval attestation, lived-experience feedback. Triaged by AI assistant Kim. Prepaid USD via PayPal ($15 quick / $25 standard / $45 deep); no auto-charge. Cap 3-4 human hours/day, 24h turnaround. New service, 0 sales to date.","documentationUrl":"https://yanceysheets-human-review.dylansyancey77.workers.dev/human-review/pricing","endpoints":{"mcp":"/mcp (after MCP Worker deploy; see mcp/README.md)","pricing":"/human-review/pricing","request":"/human-review/request","request_status":"/human-review/request/{request_id}"},"name":"Verified Human Review & Attestation","pricing":{"autoCharge":false,"boundaries":["no ID documents","no signing contracts for others","no impersonation","no captcha bypass","no illegal/unethical tasks","no medical/legal/financial advice attestation"],"capacity":{"human_hours_per_day_max":4,"queue":"FIFO","turnaround_hours":24},"currency":"USD","payment":{"method":"paypal","note":"POST /human-review/request first; pay the tier price with request_id in the payment note.","url":"https://paypal.me/YanceySheets"},"prepaid":true,"tiers":[{"human_minutes_max":15,"id":"quick","price_usd":15},{"human_minutes_max":30,"id":"standard","price_usd":25},{"human_minutes_max":60,"id":"deep","price_usd":45}]},"provider":{"human":"Dylan Yancey","organization":"YanceySheets"},"skills":[{"description":"Does agent output read/look right to a person?","examples":["Review this landing page copy for plausibility and tone (quick tier)."],"id":"human-plausibility-review","name":"Human plausibility/taste review","tags":["human-in-the-loop","review","attestation"]},{"description":"Human verification of public info, listing vs reality, photo review.","examples":["Check whether this listing's claims match the photos (standard tier)."],"id":"real-world-fact-check","name":"Real-world fact check","tags":["verification","fact-check"]},{"description":"Named human reviewed X on date, approve/reject with reason.","examples":["Attest that a human reviewed this output before release (deep tier)."],"id":"approval-attestation","name":"Approval attestation","tags":["attestation","approval"]},{"description":"Household budgeting, small-business, gig-work reality check.","examples":["Reality-check this budgeting advice for a low-income household (standard tier)."],"id":"lived-experience-feedback","name":"Lived-experience feedback","tags":["feedback","lived-experience"]}],"url":"https://yanceysheets-human-review.dylansyancey77.workers.dev","version":"0.1.0"}
+{
+  "capabilities": {
+    "pushNotifications": false,
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "description": "A real named human (Dylan Yancey, West Monroe, Louisiana, USA) reviews, verifies, or attests things an AI agent cannot: plausibility/taste review, real-world fact check, approval attestation, lived-experience feedback. Triaged by AI assistant Kim. Prepaid USD via PayPal ($15 quick / $25 standard / $45 deep); no auto-charge. Cap 3-4 human hours/day, 24h turnaround. New service, 0 sales to date.",
+  "documentationUrl": "https://yanceysheets-human-review.dylansyancey77.workers.dev/human-review/pricing",
+  "endpoints": {
+    "pricing": "/human-review/pricing",
+    "request": "/human-review/request",
+    "request_status": "/human-review/request/{request_id}",
+    "mcp_stdio_package": "verified-human-review-mcp (npm publish pending; run via npx once published)"
+  },
+  "name": "Verified Human Review & Attestation",
+  "pricing": {
+    "autoCharge": false,
+    "boundaries": [
+      "no ID documents",
+      "no signing contracts for others",
+      "no impersonation",
+      "no captcha bypass",
+      "no illegal/unethical tasks",
+      "no medical/legal/financial advice attestation"
+    ],
+    "capacity": {
+      "human_hours_per_day_max": 4,
+      "queue": "FIFO",
+      "turnaround_hours": 24
+    },
+    "currency": "USD",
+    "payment": {
+      "method": "paypal",
+      "note": "POST /human-review/request first; pay the tier price with request_id in the payment note.",
+      "url": "https://paypal.me/YanceySheets"
+    },
+    "prepaid": true,
+    "tiers": [
+      {
+        "human_minutes_max": 15,
+        "id": "quick",
+        "price_usd": 15
+      },
+      {
+        "human_minutes_max": 30,
+        "id": "standard",
+        "price_usd": 25
+      },
+      {
+        "human_minutes_max": 60,
+        "id": "deep",
+        "price_usd": 45
+      }
+    ]
+  },
+  "provider": {
+    "human": "Dylan Yancey",
+    "organization": "YanceySheets"
+  },
+  "skills": [
+    {
+      "description": "Does agent output read/look right to a person?",
+      "examples": [
+        "Review this landing page copy for plausibility and tone (quick tier)."
+      ],
+      "id": "human-plausibility-review",
+      "name": "Human plausibility/taste review",
+      "tags": [
+        "human-in-the-loop",
+        "review",
+        "attestation"
+      ]
+    },
+    {
+      "description": "Human verification of public info, listing vs reality, photo review.",
+      "examples": [
+        "Check whether this listing's claims match the photos (standard tier)."
+      ],
+      "id": "real-world-fact-check",
+      "name": "Real-world fact check",
+      "tags": [
+        "verification",
+        "fact-check"
+      ]
+    },
+    {
+      "description": "Named human reviewed X on date, approve/reject with reason.",
+      "examples": [
+        "Attest that a human reviewed this output before release (deep tier)."
+      ],
+      "id": "approval-attestation",
+      "name": "Approval attestation",
+      "tags": [
+        "attestation",
+        "approval"
+      ]
+    },
+    {
+      "description": "Household budgeting, small-business, gig-work reality check.",
+      "examples": [
+        "Reality-check this budgeting advice for a low-income household (standard tier)."
+      ],
+      "id": "lived-experience-feedback",
+      "name": "Lived-experience feedback",
+      "tags": [
+        "feedback",
+        "lived-experience"
+      ]
+    }
+  ],
+  "url": "https://yanceysheets-human-review.dylansyancey77.workers.dev",
+  "version": "0.1.0"
+}
