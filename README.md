@@ -33,18 +33,22 @@ medical/legal/financial advice attestation. Do not send secrets.
 
 ## Run it (stdio, no hosting needed)
 
+Not published to npm. Clone this repo and run the stdio server directly:
+
 ```bash
-npx -y verified-human-review-mcp
+git clone https://github.com/dylansyancey77-cmd/verified-human-review-mcp.git
+cd verified-human-review-mcp
+node stdio.mjs
 ```
 
-MCP client config:
+MCP client config (use the absolute path to your clone):
 
 ```json
 {
   "mcpServers": {
     "verified-human-review": {
-      "command": "npx",
-      "args": ["-y", "verified-human-review-mcp"]
+      "command": "node",
+      "args": ["/absolute/path/to/verified-human-review-mcp/stdio.mjs"]
     }
   }
 }
@@ -61,7 +65,7 @@ credentials in this code.
 - RapidAPI: https://rapidapi.com/DylanYancey/api/verified-human-review-api
 - Agent card: `agent-card.json` in this repo (also `.well-known/agent-card.json`)
 - Remote Streamable HTTP version: `mcp-worker.js` in this repo (deploy anywhere
-  that runs fetch-style handlers; not required for the stdio package)
+  that runs fetch-style handlers; not required for the stdio server)
 
 ## License
 

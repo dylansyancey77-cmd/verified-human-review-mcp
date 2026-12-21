@@ -17,7 +17,7 @@
     "pricing": "/human-review/pricing",
     "request": "/human-review/request",
     "request_status": "/human-review/request/{request_id}",
-    "mcp_stdio_package": "verified-human-review-mcp (npm publish pending; run via npx once published)"
+    "mcp_stdio_package": "clone https://github.com/dylansyancey77-cmd/verified-human-review-mcp and run: node stdio.mjs (not on npm)"
   },
   "name": "Verified Human Review & Attestation",
   "pricing": {

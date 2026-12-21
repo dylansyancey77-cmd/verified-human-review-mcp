@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Verified Human Review — stdio MCP server (no hosting needed).
-// Agents run this locally via npx; it proxies the live REST endpoint.
+// Agents run this locally after cloning the repo (node stdio.mjs); it proxies the live REST endpoint.
 // It never charges: request_human_review returns a PayPal payment_url to prepay.
 import readline from "node:readline";
 import { TOOLS, callTool } from "./mcp-worker.js";
