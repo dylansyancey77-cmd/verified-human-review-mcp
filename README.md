@@ -4,6 +4,8 @@ Buy a **named human's** review, verification, or attestation as MCP tools.
 The human is **Dylan Yancey** (West Monroe, Louisiana, USA), triaged by AI
 assistant Kim. New service, **0 sales to date** — listed honestly.
 
+[![MCPServers](https://img.shields.io/badge/MCP_Servers-Listed-blue)](https://mcpservers.org/servers/dylansyancey77-cmd/verified-human-review-mcp)
+
 | Tier | Price | Human time |
 |---|---|---|
 | Quick | $15 | ≤15 minutes |
