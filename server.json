@@ -1,22 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "description": "Buy a named human's review/attestation. $15/$25/$45 prepaid; no auto-charge.",
   "name": "io.github.dylansyancey77-cmd/verified-human-review",
-  "packages": [
-    {
-      "identifier": "verified-human-review-mcp",
-      "registryType": "npm",
-      "transport": {
-        "type": "stdio"
-      },
-      "version": "0.1.0"
-    }
-  ],
-  "repository": {
-    "source": "github",
-    "url": "https://github.com/dylansyancey77-cmd/verified-human-review-mcp"
-  },
   "title": "Verified Human Review & Attestation",
-  "version": "0.1.0",
-  "websiteUrl": "https://yanceysheets-human-review.dylansyancey77.workers.dev/human-review/pricing"
+  "description": "Buy Dylan Yancey's human review/attestation. $15/$25/$45 prepaid; new, 0 sales.",
+  "version": "0.4.0",
+  "websiteUrl": "https://yanceysheets-human-review.dylansyancey77.workers.dev/human-review/pricing",
+  "repository": {
+    "url": "https://github.com/dylansyancey77-cmd/verified-human-review-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://yanceysheets-human-review.dylansyancey77.workers.dev/mcp"
+    }
+  ]
 }
